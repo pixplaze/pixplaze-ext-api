@@ -29,4 +29,12 @@ public record MinecraftServerAuthorizationDetails(
         }
         return "bid:" + inviteCode;
     }
+
+    public static MinecraftServerAuthorizationDetails registration(String inviteCode, MinecraftServerInfo minecraftServerInfo) {
+        return new MinecraftServerAuthorizationDetails(inviteCode, minecraftServerInfo);
+    }
+
+    public static MinecraftServerAuthorizationDetails authorization(MinecraftServerInfo minecraftServerInfo) {
+        return new MinecraftServerAuthorizationDetails(null, minecraftServerInfo);
+    }
 }
