@@ -2,6 +2,7 @@ package com.pixplaze.api.ext;
 
 import com.pixplaze.api.ext.data.server.MinecraftServerHeartbeatInfo;
 import com.pixplaze.api.ext.data.server.MinecraftServerHeartbeatResponse;
+import com.pixplaze.api.ext.data.sync.event.SynchronizationEvent;
 
 /// Pixplaze API client of a Minecraft server.
 ///
@@ -29,4 +30,6 @@ public interface PixplazeWebApi {
     ///
     /// @param accessToken server access token
     MinecraftServerHeartbeatResponse heartbeat(String accessToken, MinecraftServerHeartbeatInfo heartbeat);
+
+    void synchronize(SynchronizationEvent synchronizationEvent);
 }
